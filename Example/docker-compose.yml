@@ -8,7 +8,7 @@ services:
     environment:
       OPENCODE_SERVER_PASSWORD: YourSecurePassword
     volumes:
-      - /your/project/folder:/project # the folder the ai agent works in
-      - /your/config/folder:/home/devtty1/.config/opencode:ro # your opencode config folder
+      - ~/Projects/<project-name>:/project # the folder the ai agent works in
+      - ~/.config/opencode:/home/devtty1/.config/opencode:ro # your opencode config folder
       - ./data/local:/home/devtty1/.local # opencode session files
       - ./data/.gitconfig:/home/devtty1/.gitconfig # the gitconfig for the agent
