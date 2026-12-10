@@ -1,0 +1,19 @@
+
+folder for global conf: $User/.config/OpenWebui:ro
+folder for docker compose files: $User/Docker/Project name
+folder for projects: $User/Projects/Project name
+folder for opencode sessions(.local/share) and so on: $User/Docker/Project name/data/share
+folder for opencode sessions(.local/state) and so on: $User/Docker/Project name/data/state
+folder for opencode cache and so on: $User/Docker/Project name/cache
+
+
+
+maybe its own config folder not the host one
+
+foldder for dev of the docker images that are used: this one
+
+the container includes git and some other tools needed for building 
+
+images only listen to localhost nor outside network
+
+change uid and gid to 1000:1000

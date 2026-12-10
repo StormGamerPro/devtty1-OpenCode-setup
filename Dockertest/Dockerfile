@@ -1,0 +1,16 @@
+FROM archlinux:latest
+
+RUN groupadd -g 1000 devtty1 && \
+    useradd -m -u 1000 -g 1000 -s /bin/bash devtty1
+
+ENV HOME=/home/devtty1
+
+RUN  pacman -Syu --noconfirm opencode npm git curl wget python base-devel \
+     cmake gcc ninja make pkgconf ca-certificates jq ripgrep grep fd nano tree less zip unzip \
+     file which procps-ng iproute2 && \
+     pacman -Scc --noconfirm
+
+USER 1000:1000
+
+WORKDIR /project
+
