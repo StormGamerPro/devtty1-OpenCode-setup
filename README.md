@@ -93,9 +93,17 @@ services:
 Create the folders in `~/Docker/<project-name>/` before starting and don't forget to create the directory where the AI Agent works in like `~/Project/<project-name>/` :  
 These folders need to be created before you run the compose file since they need to have the permissions of the `USER` and not `root`
 
+Folders you need to create in the folder `~/Docker/<project-name>/`:
+
 ```bash
 mkdir -p data/local
 touch data/.gitconfig
+```
+
+Folders you need to create in the folder `~/Project/`:
+
+```bash
+mkdir -p <project-name>
 ```
 
 
