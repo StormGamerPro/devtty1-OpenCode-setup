@@ -5,7 +5,7 @@ RUN groupadd -g 1000 devtty1 && \
 
 ENV HOME=/home/devtty1
 
-RUN  pacman -Syu --noconfirm opencode npm git curl wget python base-devel \
+RUN  pacman -Syu --noconfirm opencode npm git curl wget python base-devel nodejs \
      cmake gcc ninja make pkgconf ca-certificates jq ripgrep grep fd nano tree less zip unzip \
      file which procps-ng iproute2 chromium && \
      pacman -Scc --noconfirm
