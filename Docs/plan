@@ -5,7 +5,7 @@ folder for projects: $User/Projects/Project name
 folder for opencode sessions(.local) and so on: $User/Docker/Project name/data/local
 folder for opencode cache and so on: $User/Docker/Project name/cache
 
-commads:
+commands:
 
 in Build run sudo docker build -t devtty1-opencode:latest .
 in Example run: sudo docker compose up -d
@@ -14,7 +14,7 @@ to connect run: export OPENCODE_PASSWORD=YourSecurePassword && opencode --server
 
 maybe its own config folder not the host one
 
-foldder for dev of the docker images that are used: this one
+folder for dev of the docker images that are used: this one
 
 the container includes git and some other tools needed for building 
 
