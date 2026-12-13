@@ -57,10 +57,20 @@ The compose file itself lives in `~/Docker/<project-name>`.
 
 From the `Build/` folder:
 
+**Legacy Builder**:
+
 ```bash
 git clone https://github.com/StormGamerPro/devtty1-OpenCode-setup.git
 cd devtty1-OpenCode-setup/Build
-sudo docker build -t devtty1-opencode:latest .
+sudo docker build --no-cache --pull -t devtty1-opencode:latest .
+```
+**BuildKit**:  
+Requires the package `docker-buildx`
+
+```bash
+git clone https://github.com/StormGamerPro/devtty1-OpenCode-setup.git
+cd devtty1-OpenCode-setup/Build
+sudo docker buildx build --no-cache --pull --load -t devtty1-opencode:latest .
 ```
 ---
 
