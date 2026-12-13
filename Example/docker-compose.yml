@@ -1,6 +1,7 @@
 services:
   opencode:
     image: devtty1-opencode:latest
+    restart: unless-stopped
     container_name: opencode
     pull_policy: never
     ports:

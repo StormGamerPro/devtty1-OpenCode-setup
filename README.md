@@ -82,6 +82,7 @@ Copy `Example/docker-compose.yml` to `~/Docker/<project-name>/docker-compose.yml
 services:
   opencode:
     image: devtty1-opencode:latest
+    restart: unless-stopped
     container_name: opencode
     pull_policy: never
     ports:
