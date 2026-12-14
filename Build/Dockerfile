@@ -1,7 +1,8 @@
 FROM archlinux:latest
 
 RUN groupadd -g 1000 devtty1 && \
-    useradd -m -u 1000 -g 1000 -s /bin/bash devtty1
+    useradd -m -u 1000 -g 1000 -s /bin/bash devtty1 && \
+    mkdir /home/devtty1/.config && chown -R devtty1 /home/devtty1/.config
 
 ENV HOME=/home/devtty1
 
